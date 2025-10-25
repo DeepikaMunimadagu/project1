@@ -1,0 +1,43 @@
+name,type,latitude,longitude,contact_number,response_time,address
+Vishakhapatnam Police Station,Police Station,17.6868,83.2185,0891-2562709,5 minutes,Police Headquarters, Vishakhapatnam
+Vijayawada Police Commissionerate,Police Station,16.5062,80.6480,0866-2493333,4 minutes,Governorpet, Vijayawada
+Guntur Police Headquarters,Police Station,16.3067,80.4365,0863-2233113,6 minutes,Kothapet, Guntur
+Tirupati Central Police Station,Police Station,13.6288,79.4192,0877-2289044,5 minutes,Near Tirumala Temple, Tirupati
+Kakinada Police Station,Police Station,16.9600,82.2500,0884-2362000,7 minutes,Main Road, Kakinada
+Rajahmundry Police Commissionerate,Police Station,17.0000,81.7833,0883-2476000,5 minutes,Danavaipeta, Rajahmundry
+Nellore Police Station,Police Station,14.4500,79.9900,0861-2331933,6 minutes,Trunk Road, Nellore
+Kurnool Police Headquarters,Police Station,15.8333,78.0500,08518-225700,8 minutes,B Camp, Kurnool
+Anantapur Police Station,Police Station,14.6819,77.5988,08554-240105,7 minutes,Main Bazaar, Anantapur
+Eluru Police Station,Police Station,16.7050,81.1000,08812-232662,6 minutes,Powerpet, Eluru
+Kadapa Police Headquarters,Police Station,14.4742,78.8242,08562-242198,7 minutes,Beside Collectorate, Kadapa
+Ongole Police Station,Police Station,15.5000,79.5000,08592-286100,6 minutes,Kurnool Road, Ongole
+Srikakulam Police Headquarters,Police Station,18.3000,83.9000,08942-222508,8 minutes,Ambedkar Road, Srikakulam
+Vizianagaram Police Station,Police Station,18.1167,83.4167,08922-276163,6 minutes,Fort Road, Vizianagaram
+Vishakhapatnam Women Help Desk,Women Help Desk,17.6868,83.2185,0891-2562763,3 minutes,Police Headquarters, Vishakhapatnam
+Vijayawada Women Help Desk,Women Help Desk,16.5062,80.6480,0866-2492222,2 minutes,Commissionerate, Vijayawada
+Guntur Women Help Desk,Women Help Desk,16.3067,80.4365,08645-295487,3 minutes,Women Police Station, Guntur
+Tirupati Women Help Desk,Women Help Desk,13.6288,79.4192,0877-2289001,2 minutes,Near Bus Stand, Tirupati
+Kakinada Women Help Desk,Women Help Desk,16.9600,82.2500,0884-2363000,3 minutes,Main Police Station, Kakinada
+Rajahmundry Women Help Desk,Women Help Desk,17.0000,81.7833,0883-2476111,3 minutes,Commissionerate, Rajahmundry
+Nellore Women Help Desk,Women Help Desk,14.4500,79.9900,0861-2328800,2 minutes,Collectorate Road, Nellore
+Kurnool Women Help Desk,Women Help Desk,15.8333,78.0500,08518-244039,4 minutes,Women Police Station, Kurnool
+Anantapur Women Help Desk,Women Help Desk,14.6819,77.5988,08554-274802,3 minutes,District Headquarters, Anantapur
+Eluru Women Help Desk,Women Help Desk,16.7050,81.1000,08812-230760,3 minutes,Women Police Station, Eluru
+Kadapa Women Help Desk,Women Help Desk,14.4742,78.8242,08562-244993,4 minutes,Collectorate Road, Kadapa
+Ongole Women Help Desk,Women Help Desk,15.5000,79.5000,08592-286151,3 minutes,District Headquarters, Ongole
+Srikakulam Women Help Desk,Women Help Desk,18.3000,83.9000,08942-222566,4 minutes,District Headquarters, Srikakulam
+Vizianagaram Women Help Desk,Women Help Desk,18.1167,83.4167,08922-276655,3 minutes,Fort Area, Vizianagaram
+King George Hospital,Hospital,17.7286,83.3167,0891-2564111,8 minutes,Maharanipeta, Vishakhapatnam
+Government General Hospital,Hospital,16.5062,80.6480,0866-2577333,7 minutes,Gunadala, Vijayawada
+Government General Hospital,Hospital,16.3067,80.4365,0863-2235000,9 minutes,Arundalpet, Guntur
+SVIMS Hospital,Hospital,13.6288,79.4192,0877-2287777,6 minutes,Tirupati
+Government General Hospital,Hospital,16.9600,82.2500,0884-2372842,10 minutes,Kakinada
+Government General Hospital,Hospital,17.0000,81.7833,0883-2446255,8 minutes,Rajahmundry
+Government General Hospital,Hospital,14.4500,79.9900,0861-2322444,9 minutes,Nellore
+Government General Hospital,Hospital,15.8333,78.0500,08518-278201,11 minutes,Kurnool
+Government General Hospital,Hospital,14.6819,77.5988,08554-227501,10 minutes,Anantapur
+Government General Hospital,Hospital,16.7050,81.1000,08812-225500,8 minutes,Eluru
+Government General Hospital,Hospital,14.4742,78.8242,08562-243333,9 minutes,Kadapa
+Government General Hospital,Hospital,15.5000,79.5000,08592-229999,7 minutes,Ongole
+Government General Hospital,Hospital,18.3000,83.9000,08942-222222,12 minutes,Srikakulam
+Government General Hospital,Hospital,18.1167,83.4167,08922-276222,8 minutes,Vizianagaram
